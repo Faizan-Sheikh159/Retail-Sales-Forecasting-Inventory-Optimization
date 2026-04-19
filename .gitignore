@@ -1,0 +1,17 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+models/*.pkl
+
+.streamlit/secrets.toml
+
+outputs/
+images/
+
+data/
+
+.DS_Store
+Thumbs.db
